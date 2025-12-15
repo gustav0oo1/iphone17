@@ -2,7 +2,7 @@ function Hero() {
     return (
         <section className="relative h-screen overflow-hidden bg-black">
             <div className="absolute top-0 bottom-0 right-0 left-0 z-0">
-                <img src="../../public/img/hero.jpg" className="w-full object-cover opacity-90"></img>
+                <img src="img/hero.jpg" className="w-full object-cover opacity-90"></img>
                 <div className="absolute inset-0 bg-gradient-to-b black/30 via-transparent to-black/80"></div>
             </div>
 
